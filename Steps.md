@@ -3,7 +3,7 @@
 + [pyproject.toml](https://github.com/IgorNk500/pylib-template/pyproject.toml)
 + [CHANGELOG.md](https://github.com/IgorNk500/pylib-template/CHANGELOG.md)
 + Name of the package
-+ And actions variable PYPI_PROJECT_URL to your project url in pypi.
++ And actions variable PYPI_PROJECT_URL to your project PyPi URL.
 ***
 
 ## These steps will help you do that:
